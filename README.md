@@ -39,7 +39,7 @@ The mechanism follows **US Patent 4,609,231**, *"Floppy Diskette Storage Contain
   <img src="images/photo-top-down.jpg" alt="Top-down view of the slots and guide ribs" width="45%">
 </p>
 
-*Pictured: the v0.2 box with the v0.1 arms, cam discs and knob. The cam discs are clamped together on a threaded rod. The v0.3 camshaft, cover plate and knob haven't been printed yet.*
+*Pictured: the v0.2 box with the v0.1 arms, cam discs and knob. The cam discs are clamped together on a threaded rod. This test box was printed shorter than the design to save print time, so the disks stand higher above the rim than they will in the full-height box from the STLs. The v0.3 camshaft, cover plate and knob haven't been printed yet.*
 
 ---
 
