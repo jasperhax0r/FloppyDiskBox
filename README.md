@@ -4,7 +4,9 @@ A 3D-printable, open-source recreation of a 1980s floppy disk storage box. Turn 
 
 The mechanism follows **US Patent 4,609,231**, *"Floppy Diskette Storage Container"* (1986), and was redesigned from scratch for FDM printing. It holds **20 × 3.5" disks**.
 
-![Cross-section: at rest and at peak lift](images/section.png)
+<p align="center">
+  <img src="images/floppy-holder-demo.gif" alt="Turning the knob raises one disk at a time" width="360">
+</p>
 
 > **Status:** v0.3 concept. v0.1 and v0.2 were printed and tested (see [Design history](#design-history)). v0.3 came from that testing and so far has only been checked in simulation. **Print the 3-slot test rig first.**
 
@@ -12,6 +14,7 @@ The mechanism follows **US Patent 4,609,231**, *"Floppy Diskette Storage Contain
 
 ## Contents
 
+- [Photos](#photos)
 - [How it works](#how-it-works)
 - [Printed parts](#printed-parts)
 - [Hardware](#hardware)
@@ -25,7 +28,24 @@ The mechanism follows **US Patent 4,609,231**, *"Floppy Diskette Storage Contain
 
 ---
 
+## Photos
+
+<p align="center">
+  <img src="images/photo-front.jpg" alt="Front view with disks loaded" width="45%">
+  <img src="images/photo-disk-raised.jpg" alt="One disk raised so its label can be read" width="45%">
+</p>
+<p align="center">
+  <img src="images/photo-disk-raised-angle.jpg" alt="Raised disk, seen from an angle" width="45%">
+  <img src="images/photo-top-down.jpg" alt="Top-down view of the slots and guide ribs" width="45%">
+</p>
+
+*Pictured: the v0.2 box with the v0.1 arms, cam discs and knob. The cam discs are clamped together on a threaded rod. The v0.3 camshaft, cover plate and knob haven't been printed yet.*
+
+---
+
 ## How it works
+
+![Cross-section: at rest and at peak lift](images/section.png)
 
 Each disk sits in its own slot on a **support arm** that pivots on a common hinge rod. Each arm has a short **lever tab** hanging below it. One **camshaft** runs the length of the box. It has one tooth per disk, and each tooth is 18° further round than the last (360° ÷ 20).
 
@@ -134,6 +154,7 @@ Changes for 3D printing:
 - **Remaining problems found in testing:**
   - Gluing 20 discs into a straight stack was tedious.
   - The small peg between the knob and the first disc broke, and the joint was hard to reach to glue. The workaround was gluing washers in and running the knob further out.
+  - The working build in the photos and the GIF holds the cam discs together on a threaded rod through the stack instead of glue.
 
 ### v0.3: one-piece cam, front loading, hex drive
 
